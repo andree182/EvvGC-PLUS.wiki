@@ -36,6 +36,7 @@ recommend to add ferrite rings on motor wires (2-3 windings are enough) and to
 use twisted I2C connection cable shorter than 30 cm. Keep I2C cable away from
 battery and motor wires because motors are major source of I2C errors.
 
+[[Ferrite_Rings.jpg]]
 
 Setting up dead-time
 --------------------
@@ -218,7 +219,8 @@ For windows, here are the original instructions:
     for msys, "C:\Qt5.5.0\Tools\mingw492_32\bin\" for MinGW 4.9.2 and
     "C:\Program Files (x86)\gcc-arm-none-eabi-4_9-2015q2\bin\" for GCC ARM Embeded).
   * Press OK (3 times).
-  * Name: PATH.png Views: 30 Size: 36.6 KB Description: Add MinGW and GCC ARM to system path.
+
+    [[PATH.png]]
 * Download EvvGC-PLUS source code from github. Extract .zip archive.
 * Download QCustomPlot. Extract it. Copy qcustomplot.h and qcustomplot.cpp files
   to "Full-Path-to-EvvGC-PLUS-source/Configurator/3rdparty/".
@@ -241,10 +243,17 @@ Here is the list the firmware was tested with by the original author:
 * Old version of EvvGC v1.2 board with IRF7343 FETs and manually installed
   pull-down resistors. The board was completely dead. Refurbished by me.
   This is donated hardware.
+
+  [[EvvGCv1.2old_top.jpg]] [[EvvGCv1.2old_btm.jpg]]
+
 * EvvGC v1.2 board with SI4599 FETs and pull-down resistors installed + IMU.
   The board was completely dead. Refurbished by me. This is donated hardware. 
+
+  [[EvvGCv1.2top.jpg]] [[EvvGCv1.2btm.jpg]] [[IMUv1.2.jpg]]
+
 * EvvGC v1.3 board + tiny IMU:
 
+  [[EvvGCv1.3top.jpg]] [[TinyIMUv1.3.jpg]]
 
 
 Feature description
@@ -258,11 +267,13 @@ To increase motor driving efficiency EvvGC-PLUS firmware uses third harmonic inj
 following graph shows waveform difference between simple sine wave based PWM and
 PWM with third harmonic injection applied:
 
-Name: PWMvsTHI_PWM.png Views: 98 Size: 125.8 KB Description: Waveform of simple sine wave based PWM versus Third Harmonic Injection (THI) PWM.
+![[PWMvsTHI_PWM.png]]
+
+(Waveform of simple sine wave based PWM versus Third Harmonic Injection (THI) PWM.)
 
 To enable third harmonic injection PWM, check THI checkbox for selected output channel:
 
-Name: THI_enable.png Views: 72 Size: 8.6 KB Description: Third harmonic injection PWM is enabled by THI checkbox.
+[[THI_enable.png]]
 
 
 PID controller for motor speed
